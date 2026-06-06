@@ -1,0 +1,7 @@
+name = "crm-site"
+pages_build_output_dir = "dist"
+
+[[ d1_databases ]]
+binding = "DB"
+database_name = "crm-db"
+database_id = "c6bc44bb-f043-4049-9dac-3c5cde2bd036"
